@@ -1,0 +1,27 @@
+Año 2023:
+los ingresos de la empresa 1 son: 11000
+los ingresos de la empresa 2 son: 5100
+los ingresos de la empresa 3 son: 5200
+los ingresos de la empresa 4 son: 5400
+los ingresos de la empresa 5 son: 4500
+
+Año 2024:
+los ingresos de la empresa 1 son: 12900
+los ingresos de la empresa 2 son: 5600
+los ingresos de la empresa 3 son: 6600
+los ingresos de la empresa 4 son: 8800
+los ingresos de la empresa 5 son: 7500
+
+Año 2025:
+los ingresos de la empresa 1 son: 12000
+los ingresos de la empresa 2 son: 9400
+los ingresos de la empresa 3 son: 10300
+los ingresos de la empresa 4 son: 10800
+los ingresos de la empresa 5 son: 9900
+
+total:
+los ingresos totales de la empresa 1 son: 35900
+los ingresos totales de la empresa 2 son: 20100
+los ingresos totales de la empresa 3 son: 22100
+los ingresos totales de la empresa 4 son: 25000
+los ingresos totales de la empresa 5 son: 21900
